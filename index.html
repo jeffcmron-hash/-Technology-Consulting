@@ -1,0 +1,735 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Infinity Technology Consulting for Modern Business Growth | infinitytechconsulting.com</title>
+<meta name="description" content="Infinity Technology Consulting delivers expert IT advisory, cybersecurity, cloud computing, and digital transformation services to help modern businesses grow and compete.">
+<link rel="canonical" href="https://infinitytechconsulting.com/">
+<meta property="og:title" content="Infinity Technology Consulting for Modern Business Growth">
+<meta property="og:description" content="Professional technology consulting — from cybersecurity and cloud to digital transformation and software support. Expert guidance for modern business success.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://infinitytechconsulting.com/">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#040812;
+  --ink2:#080F1E;
+  --teal:#00C8A0;
+  --teal2:#00F5C4;
+  --teal3:rgba(0,200,160,0.08);
+  --blue:#0A4FD4;
+  --blue2:#1A6BF0;
+  --silver:#8B9BB8;
+  --light:#F0F4FB;
+  --white:#FFFFFF;
+  --cream:#F8FAFE;
+  --text:#0C1524;
+  --mid:#3A4A64;
+  --muted:#6B7A94;
+  --border:#E0E8F4;
+  --border2:rgba(0,200,160,0.18);
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'DM Sans',sans-serif;background:var(--cream);color:var(--text);line-height:1.7;overflow-x:hidden}
+
+/* ── HEADER ── */
+header{background:var(--ink);position:sticky;top:0;z-index:200;border-bottom:1px solid rgba(0,200,160,0.08)}
+.hdr{max-width:1260px;margin:0 auto;padding:0 44px;height:66px;display:flex;align-items:center;justify-content:space-between}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none}
+.logo-mark{width:36px;height:36px;border-radius:8px;background:linear-gradient(135deg,var(--teal),var(--blue));display:flex;align-items:center;justify-content:center;font-family:'Syne',sans-serif;font-size:14px;font-weight:800;color:#fff;flex-shrink:0}
+.logo-name{font-family:'Syne',sans-serif;font-size:15px;font-weight:700;color:#fff;letter-spacing:0.01em}
+.logo-sub{font-size:10px;color:rgba(255,255,255,0.3);display:block;margin-top:-2px;letter-spacing:0.05em}
+nav{display:flex;align-items:center;gap:4px}
+nav a{font-size:13px;font-weight:500;color:rgba(255,255,255,0.5);text-decoration:none;padding:7px 13px;border-radius:6px;transition:all 0.2s}
+nav a:hover{color:#fff;background:rgba(255,255,255,0.06)}
+.nav-cta{background:var(--teal)!important;color:var(--ink)!important;font-weight:700!important}
+.nav-cta:hover{background:var(--teal2)!important}
+
+/* ── HERO ── */
+.hero{background:var(--ink);min-height:94vh;display:grid;grid-template-columns:1fr 1fr;position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 60% 80% at 72% 44%,rgba(0,200,160,0.1) 0%,transparent 62%),radial-gradient(ellipse 40% 55% at 8% 85%,rgba(10,79,212,0.1) 0%,transparent 55%)}
+.hero::after{content:'';position:absolute;bottom:0;left:0;right:0;height:1px;background:linear-gradient(90deg,transparent,rgba(0,200,160,0.25),transparent)}
+.hero-left{display:flex;flex-direction:column;justify-content:center;padding:88px 56px 88px 60px;position:relative;z-index:2}
+.h-eyebrow{display:inline-flex;align-items:center;gap:9px;background:rgba(0,200,160,0.08);border:1px solid rgba(0,200,160,0.2);border-radius:100px;padding:5px 14px;font-size:11px;font-weight:600;letter-spacing:0.18em;text-transform:uppercase;color:var(--teal);margin-bottom:24px;width:fit-content}
+.h-dot{width:6px;height:6px;border-radius:50%;background:var(--teal);animation:blink 2s infinite}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:0.2}}
+.hero h1{font-family:'Syne',sans-serif;font-size:clamp(36px,4.2vw,62px);font-weight:800;color:#fff;line-height:1.05;letter-spacing:-0.03em;margin-bottom:22px}
+.hero h1 em{font-style:normal;color:var(--teal)}
+.hero-p{font-size:16px;color:rgba(255,255,255,0.48);line-height:1.85;max-width:480px;font-weight:300;margin-bottom:44px}
+.hero-kpis{display:flex;gap:36px}
+.kn{font-family:'Syne',sans-serif;font-size:26px;font-weight:800;color:var(--teal);display:block;line-height:1}
+.kl{font-size:10px;color:rgba(255,255,255,0.3);letter-spacing:0.12em;text-transform:uppercase;margin-top:4px;display:block}
+.hero-right{position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.hero-art{position:absolute;inset:0;display:flex;align-items:center;justify-content:center}
+.ring{position:absolute;border-radius:50%;border:1px solid}
+.r1{width:500px;height:500px;border-color:rgba(0,200,160,0.08);animation:rot 60s linear infinite}
+.r2{width:360px;height:360px;border-color:rgba(10,79,212,0.14);animation:rot 40s linear infinite reverse}
+.r3{width:220px;height:220px;border-color:rgba(0,200,160,0.18);background:rgba(0,200,160,0.04);display:flex;align-items:center;justify-content:center;font-size:64px}
+@keyframes rot{from{transform:rotate(0)}to{transform:rotate(360deg)}}
+.fchip{position:absolute;background:rgba(255,255,255,0.04);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,0.07);border-radius:10px;padding:10px 16px;color:rgba(255,255,255,0.65);font-size:12px;font-weight:500;white-space:nowrap;font-family:'DM Sans',sans-serif}
+.fc1{top:18%;right:7%;animation:bob 4s ease-in-out infinite}
+.fc2{bottom:24%;left:5%;animation:bob 5s ease-in-out infinite 1s}
+.fc3{top:60%;right:5%;animation:bob 3.5s ease-in-out infinite 0.5s}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+
+/* ── TEAL STRIPE ── */
+.teal-line{height:2px;background:linear-gradient(90deg,transparent,var(--teal),var(--blue),transparent)}
+
+/* ── MARQUEE ── */
+.mqwrap{background:var(--ink2);padding:12px 0;overflow:hidden;white-space:nowrap;border-bottom:1px solid rgba(255,255,255,0.04)}
+.mqtrack{display:inline-flex;animation:mq 28s linear infinite}
+.mqi{font-family:'Syne',sans-serif;font-size:11px;font-weight:600;letter-spacing:0.2em;text-transform:uppercase;color:rgba(255,255,255,0.35);padding:0 28px}
+.mqd{color:var(--teal);opacity:0.5}
+@keyframes mq{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* ── WRAP ── */
+.wrap{max-width:1260px;margin:0 auto;padding:0 44px}
+
+/* ── LABELS ── */
+.eye{font-family:'Syne',sans-serif;font-size:11px;font-weight:700;letter-spacing:0.22em;text-transform:uppercase;color:var(--teal);margin-bottom:8px}
+.sh{font-family:'Syne',sans-serif;font-size:clamp(24px,2.8vw,38px);font-weight:800;color:var(--ink);line-height:1.14;letter-spacing:-0.025em}
+.sh em{font-style:normal;color:var(--teal)}
+.sline{width:44px;height:3px;background:linear-gradient(90deg,var(--teal),var(--blue));border-radius:2px;margin-top:14px}
+
+/* ── INLINE LINK ── */
+.ilink{color:var(--blue);font-weight:500;text-decoration:none;border-bottom:1.5px solid rgba(10,79,212,0.25);padding-bottom:1px;transition:all 0.2s}
+.ilink:hover{color:var(--blue2);border-bottom-color:var(--blue2)}
+
+/* ── INTRO ── */
+.intro{padding:92px 0;border-bottom:1px solid var(--border)}
+.intro-g{display:grid;grid-template-columns:1fr 300px;gap:72px;align-items:start}
+.prose p{font-size:15px;color:var(--mid);line-height:1.95;margin-bottom:16px;font-weight:400}
+.prose p:last-child{margin-bottom:0}
+.side-stack{display:flex;flex-direction:column;gap:12px;position:sticky;top:78px}
+.sc{background:var(--white);border:1px solid var(--border);border-radius:14px;padding:18px 20px}
+.sc.dark{background:var(--ink);border-color:var(--ink)}
+.sc-lbl{font-family:'Syne',sans-serif;font-size:10px;font-weight:700;letter-spacing:0.15em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.sc-lbl.lt{color:rgba(255,255,255,0.3)}
+.sc-val{font-family:'Syne',sans-serif;font-size:18px;font-weight:800;color:var(--ink);line-height:1.2}
+.sc-val.lt{color:var(--teal)}
+.sc-note{font-size:12px;color:var(--muted);margin-top:4px;line-height:1.4}
+.sc-note.lt{color:rgba(255,255,255,0.3)}
+
+/* ── WHAT IS ── */
+.whatis{padding:92px 0;background:var(--white);border-bottom:1px solid var(--border)}
+.whatis-g{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:start}
+.whatis-body .prose p{margin-bottom:16px}
+.pquote{border-left:3px solid var(--teal);padding:14px 22px;margin:22px 0;background:rgba(0,200,160,0.04);border-radius:0 12px 12px 0}
+.pquote p{font-family:'Syne',sans-serif;font-size:17px;font-style:italic;color:var(--ink);line-height:1.6;font-weight:500}
+.focus-list{display:flex;flex-direction:column;gap:10px;margin-top:8px}
+.fl{display:flex;align-items:flex-start;gap:13px;padding:14px 16px;background:var(--light);border-radius:10px;border-left:3px solid var(--teal)}
+.fl-ico{font-size:18px;flex-shrink:0;margin-top:2px}
+.fl-text{font-size:13px;color:var(--mid);line-height:1.55}
+.fl-text strong{color:var(--ink);font-weight:600}
+
+/* ── IMPORTANCE ── */
+.importance{padding:92px 0;background:var(--ink);border-bottom:1px solid rgba(255,255,255,0.04);position:relative;overflow:hidden}
+.importance::before{content:'';position:absolute;top:-60px;right:-60px;width:380px;height:380px;border-radius:50%;background:rgba(0,200,160,0.07)}
+.importance .wrap{position:relative;z-index:1}
+.importance .eye{color:rgba(255,255,255,0.4)}
+.importance .sh{color:#fff}
+.imp-g{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:start;margin-top:14px}
+.imp-body p{font-size:15px;color:rgba(255,255,255,0.52);line-height:1.9;font-weight:300;margin-bottom:14px}
+.imp-cards{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.ic{background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.07);border-radius:13px;padding:20px 18px;transition:all 0.28s}
+.ic:hover{background:rgba(255,255,255,0.07);border-color:rgba(0,200,160,0.22);transform:translateY(-3px)}
+.ic-ico{font-size:26px;margin-bottom:10px;display:block}
+.ic-t{font-family:'Syne',sans-serif;font-size:14px;font-weight:700;color:#fff;margin-bottom:4px}
+.ic-d{font-size:12px;color:rgba(255,255,255,0.38);line-height:1.5}
+
+/* ── SERVICES TABLE ── */
+.services{padding:92px 0;border-bottom:1px solid var(--border)}
+.tbl-outer{overflow-x:auto;border-radius:14px;border:1px solid var(--border);box-shadow:0 2px 18px rgba(0,0,0,0.04);margin-top:48px}
+table{width:100%;border-collapse:collapse;font-size:13px;min-width:520px}
+thead tr{background:var(--ink)}
+th{padding:15px 20px;text-align:left;font-family:'Syne',sans-serif;font-size:10px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:rgba(255,255,255,0.5);white-space:nowrap}
+th:first-child{color:var(--teal)}
+tbody tr{border-bottom:1px solid var(--border);transition:background 0.14s}
+tbody tr:last-child{border-bottom:none}
+tbody tr:hover{background:rgba(0,200,160,0.025)}
+td{padding:14px 20px;color:var(--mid);vertical-align:middle}
+td:first-child{font-weight:600;color:var(--ink)}
+.svc-pill{display:inline-flex;align-items:center;gap:6px;padding:4px 10px;border-radius:20px;font-size:11px;font-weight:600}
+.sp-a{background:#E6FBF5;color:#047858}
+.sp-b{background:#FEF2F2;color:#991B1B}
+.sp-c{background:#EFF6FF;color:#1D4ED8}
+.sp-d{background:#F5F3FF;color:#5B21B6}
+.sp-e{background:#FFF7ED;color:#C2410C}
+.sp-f{background:#F0FDF4;color:#15803D}
+
+/* ── ROLE ── */
+.role{padding:92px 0;background:var(--white);border-bottom:1px solid var(--border)}
+.role-g{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:start}
+.role-body .prose p{margin-bottom:16px}
+.role-steps{display:flex;flex-direction:column;gap:0}
+.rs{display:flex;align-items:flex-start;gap:16px;padding:16px 0;border-bottom:1px solid var(--border)}
+.rs:last-child{border-bottom:none}
+.rs-num{width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,var(--teal),var(--blue));display:flex;align-items:center;justify-content:center;font-family:'Syne',sans-serif;font-size:12px;font-weight:800;color:#fff;flex-shrink:0}
+.rs-t{font-family:'Syne',sans-serif;font-size:14px;font-weight:700;color:var(--ink);margin-bottom:3px}
+.rs-d{font-size:12px;color:var(--muted);line-height:1.5}
+
+/* ── BENEFITS ── */
+.benefits{padding:92px 0;border-bottom:1px solid var(--border)}
+.benefits-g{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:start}
+.benefits-body .prose p{margin-bottom:16px}
+.ben-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.bg{background:var(--light);border:1px solid var(--border);border-radius:14px;padding:20px 18px;transition:all 0.25s;position:relative;overflow:hidden}
+.bg::after{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--teal),var(--blue));transform:scaleX(0);transform-origin:left;transition:transform 0.3s}
+.bg:hover{border-color:var(--border2);transform:translateY(-3px);box-shadow:0 10px 28px rgba(0,200,160,0.08)}
+.bg:hover::after{transform:scaleX(1)}
+.bg-ico{font-size:28px;margin-bottom:10px;display:block}
+.bg-t{font-family:'Syne',sans-serif;font-size:14px;font-weight:700;color:var(--ink);margin-bottom:5px}
+.bg-d{font-size:12px;color:var(--muted);line-height:1.5}
+
+/* ── DIGITAL TRANSFORM ── */
+.dt{padding:92px 0;background:var(--ink);border-bottom:1px solid rgba(255,255,255,0.04)}
+.dt .eye{color:rgba(255,255,255,0.4)}
+.dt .sh{color:#fff}
+.dt-g{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:start;margin-top:14px}
+.dt-body p{font-size:15px;color:rgba(255,255,255,0.52);line-height:1.9;font-weight:300;margin-bottom:14px}
+.dt-items{display:flex;flex-direction:column;gap:12px}
+.dti{display:flex;align-items:flex-start;gap:14px;padding:16px 18px;background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.07);border-radius:12px;transition:all 0.25s}
+.dti:hover{background:rgba(255,255,255,0.07);border-color:rgba(0,200,160,0.2)}
+.dti-ico{font-size:22px;flex-shrink:0;margin-top:2px}
+.dti-t{font-family:'Syne',sans-serif;font-size:13px;font-weight:700;color:#fff;margin-bottom:3px}
+.dti-d{font-size:12px;color:rgba(255,255,255,0.38);line-height:1.5}
+
+/* ── CYBERSECURITY ── */
+.cyber{padding:92px 0;border-bottom:1px solid var(--border)}
+.cyber-g{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:start}
+.cyber-body .prose p{margin-bottom:16px}
+.threat-cards{display:flex;flex-direction:column;gap:10px}
+.tc{display:flex;align-items:flex-start;gap:13px;padding:14px 16px;background:var(--white);border:1px solid var(--border);border-top:2px solid #DC2626;border-radius:12px;transition:all 0.25s}
+.tc:hover{box-shadow:0 6px 18px rgba(220,38,38,0.07);transform:translateY(-2px)}
+.tc-ico{font-size:20px;flex-shrink:0;margin-top:2px}
+.tc-t{font-family:'Syne',sans-serif;font-size:13px;font-weight:700;color:var(--ink);margin-bottom:3px}
+.tc-d{font-size:12px;color:var(--muted);line-height:1.5}
+
+/* ── CLOUD ── */
+.cloud{padding:92px 0;background:var(--white);border-bottom:1px solid var(--border)}
+.cloud-g{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:start}
+.cloud-body .prose p{margin-bottom:16px}
+.cloud-features{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.cf{background:var(--light);border:1px solid var(--border);border-radius:12px;padding:18px 16px;transition:all 0.25s}
+.cf:hover{border-color:var(--border2);background:var(--white)}
+.cf-ico{font-size:26px;margin-bottom:10px;display:block}
+.cf-t{font-family:'Syne',sans-serif;font-size:13px;font-weight:700;color:var(--ink);margin-bottom:4px}
+.cf-d{font-size:12px;color:var(--muted);line-height:1.5}
+
+/* ── INDUSTRIES ── */
+.industries{padding:92px 0;border-bottom:1px solid var(--border)}
+.ind-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:48px}
+.ind{background:var(--white);border:1px solid var(--border);border-radius:14px;padding:22px 18px;text-align:center;transition:all 0.28s;cursor:default}
+.ind:hover{border-color:var(--border2);transform:translateY(-4px);box-shadow:0 12px 32px rgba(0,200,160,0.08)}
+.ind-ico{font-size:32px;margin-bottom:10px;display:block}
+.ind-name{font-family:'Syne',sans-serif;font-size:13px;font-weight:700;color:var(--ink)}
+
+/* ── FUTURE ── */
+.future{padding:92px 0;background:var(--ink);border-bottom:1px solid rgba(255,255,255,0.04);position:relative;overflow:hidden}
+.future::before{content:'';position:absolute;bottom:-80px;left:-60px;width:400px;height:400px;border-radius:50%;background:rgba(10,79,212,0.08)}
+.future .wrap{position:relative;z-index:1}
+.future .eye{color:rgba(255,255,255,0.4)}
+.future .sh{color:#fff}
+.future-g{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:start;margin-top:14px}
+.future-body p{font-size:15px;color:rgba(255,255,255,0.52);line-height:1.9;font-weight:300;margin-bottom:14px}
+.future-cards{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.fc-card{background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.07);border-radius:13px;padding:20px 18px;transition:all 0.28s}
+.fc-card:hover{background:rgba(255,255,255,0.07);border-color:rgba(0,200,160,0.2)}
+.fcc-ico{font-size:26px;margin-bottom:10px;display:block}
+.fcc-t{font-family:'Syne',sans-serif;font-size:13px;font-weight:700;color:#fff;margin-bottom:4px}
+.fcc-d{font-size:12px;color:rgba(255,255,255,0.38);line-height:1.5}
+
+/* ── TIPS ── */
+.tips{padding:92px 0;border-bottom:1px solid var(--border)}
+.tips-g{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:start}
+.tips-body .prose p{margin-bottom:16px}
+.tips-list{display:flex;flex-direction:column;gap:10px}
+.tip{display:flex;align-items:flex-start;gap:13px;padding:14px 16px;background:var(--light);border-radius:10px}
+.tip::before{content:'✓';width:24px;height:24px;background:rgba(0,200,160,0.12);color:var(--teal);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:900;flex-shrink:0;margin-top:1px}
+.tip-text{font-size:13px;color:var(--mid);line-height:1.55}
+.tip-text strong{color:var(--ink);font-weight:600}
+
+/* ── CONCLUSION ── */
+.conc{padding:110px 0;background:var(--ink);position:relative;overflow:hidden}
+.conc::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 65% 65% at 50% 50%,rgba(0,200,160,0.1) 0%,transparent 68%)}
+.conc .wrap{position:relative;z-index:1;text-align:center}
+.conc-line{width:52px;height:2px;background:linear-gradient(90deg,var(--teal),var(--blue));margin:0 auto 32px;border-radius:2px}
+.conc h2{font-family:'Syne',sans-serif;font-size:clamp(28px,4vw,52px);font-weight:800;color:#fff;line-height:1.1;letter-spacing:-0.025em;margin-bottom:22px;max-width:760px;margin-left:auto;margin-right:auto}
+.conc h2 em{font-style:normal;color:var(--teal)}
+.conc p{font-size:15px;color:rgba(255,255,255,0.46);max-width:640px;margin:0 auto 14px;line-height:1.9;font-weight:300}
+
+/* ── FOOTER ── */
+footer{background:#03060F;border-top:1px solid rgba(255,255,255,0.05)}
+.ftr{max-width:1260px;margin:0 auto;padding:56px 44px 32px}
+.ftr-g{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:56px;margin-bottom:44px}
+.ftr-logo-wrap{display:flex;align-items:center;gap:11px;text-decoration:none;margin-bottom:14px}
+.ftr-desc{font-size:13px;color:rgba(255,255,255,0.28);line-height:1.75;max-width:255px}
+.ftr-col h4{font-family:'Syne',sans-serif;font-size:10px;font-weight:700;letter-spacing:0.18em;text-transform:uppercase;color:rgba(255,255,255,0.25);margin-bottom:14px}
+.ftr-col a{display:block;font-size:13px;color:rgba(255,255,255,0.4);text-decoration:none;margin-bottom:9px;transition:color 0.2s}
+.ftr-col a:hover{color:#fff}
+.ftr-btm{border-top:1px solid rgba(255,255,255,0.05);padding-top:22px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
+.ftr-btm p{font-size:11px;color:rgba(255,255,255,0.2)}
+.ftags{display:flex;gap:8px}
+.ftag{font-size:10px;padding:3px 9px;border-radius:4px;background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.07);color:rgba(255,255,255,0.22);letter-spacing:0.07em;text-transform:uppercase}
+
+/* FADE */
+.fade{opacity:0;transform:translateY(26px);transition:opacity 0.72s ease,transform 0.72s ease}
+.fade.on{opacity:1;transform:translateY(0)}
+
+/* RESPONSIVE */
+@media(max-width:1024px){
+  .hero{grid-template-columns:1fr;min-height:auto}
+  .hero-right{display:none}
+  .hero-left{padding:60px 32px}
+  .intro-g{grid-template-columns:1fr;gap:32px}
+  .side-stack{position:static;flex-direction:row;flex-wrap:wrap}
+  .sc{flex:1;min-width:130px}
+  .whatis-g,.imp-g,.role-g,.benefits-g,.dt-g,.cyber-g,.cloud-g,.tips-g,.future-g{grid-template-columns:1fr;gap:36px}
+  .ind-grid{grid-template-columns:repeat(2,1fr)}
+  .ftr-g{grid-template-columns:1fr 1fr;gap:36px}
+}
+@media(max-width:768px){
+  .hdr{padding:0 20px}nav{display:none}
+  .wrap{padding:0 20px}
+  .hero-left{padding:52px 20px}
+  .hero-kpis{gap:18px}
+  .imp-cards,.ben-grid,.cloud-features,.future-cards{grid-template-columns:1fr}
+  .ind-grid{grid-template-columns:1fr 1fr}
+  .ftr{padding:40px 20px 24px}
+  .ftr-g{grid-template-columns:1fr;gap:28px}
+  .ftr-btm{flex-direction:column;align-items:flex-start;padding-top:18px}
+}
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+  <div class="hdr">
+    <a href="https://infinitytechconsulting.com/" class="logo">
+      <div class="logo-mark">∞</div>
+      <div>
+        <span class="logo-name">Infinity Tech Consulting</span>
+        <span class="logo-sub">Modern Business Growth</span>
+      </div>
+    </a>
+    <nav>
+      <a href="#">Services</a>
+      <a href="#">Solutions</a>
+      <a href="#">Industries</a>
+      <a href="#">About</a>
+      <a href="https://infinitytechconsulting.com/" class="nav-cta">Get Started</a>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-left">
+    <div class="h-eyebrow"><span class="h-dot"></span>Enterprise Technology Partner</div>
+    <h1>Infinity Technology<br>Consulting for<br><em>Modern Business</em><br>Growth</h1>
+    <p class="hero-p">Companies of all sizes rely on digital solutions, advanced software, and smart technology strategies to stay competitive. Expert guidance makes the difference.</p>
+    <div class="hero-kpis">
+      <div><span class="kn">100%</span><span class="kl">Digital Focus</span></div>
+      <div><span class="kn">24/7</span><span class="kl">Tech Support</span></div>
+      <div><span class="kn">∞</span><span class="kl">Scalable Growth</span></div>
+    </div>
+  </div>
+  <div class="hero-right">
+    <div class="hero-art">
+      <div class="ring r1"></div>
+      <div class="ring r2"></div>
+      <div class="ring r3">⚙️</div>
+      <div class="fchip fc1">🔒 Cybersecurity First</div>
+      <div class="fchip fc2">☁️ Cloud Solutions</div>
+      <div class="fchip fc3">📊 Digital Strategy</div>
+    </div>
+  </div>
+</section>
+
+<div class="teal-line"></div>
+
+<!-- MARQUEE -->
+<div class="mqwrap">
+  <div class="mqtrack">
+    <span class="mqi">IT Infrastructure <span class="mqd">·</span></span>
+    <span class="mqi">Cybersecurity <span class="mqd">·</span></span>
+    <span class="mqi">Cloud Computing <span class="mqd">·</span></span>
+    <span class="mqi">Digital Transformation <span class="mqd">·</span></span>
+    <span class="mqi">Software Development <span class="mqd">·</span></span>
+    <span class="mqi">Technical Support <span class="mqd">·</span></span>
+    <span class="mqi">Data Management <span class="mqd">·</span></span>
+    <span class="mqi">Business Growth <span class="mqd">·</span></span>
+    <span class="mqi">IT Infrastructure <span class="mqd">·</span></span>
+    <span class="mqi">Cybersecurity <span class="mqd">·</span></span>
+    <span class="mqi">Cloud Computing <span class="mqd">·</span></span>
+    <span class="mqi">Digital Transformation <span class="mqd">·</span></span>
+    <span class="mqi">Software Development <span class="mqd">·</span></span>
+    <span class="mqi">Technical Support <span class="mqd">·</span></span>
+    <span class="mqi">Data Management <span class="mqd">·</span></span>
+    <span class="mqi">Business Growth <span class="mqd">·</span></span>
+  </div>
+</div>
+
+<!-- INTRO -->
+<section class="intro fade">
+  <div class="wrap">
+    <div class="intro-g">
+      <div>
+        <div class="eye">Introduction</div>
+        <h2 class="sh">Expert Guidance for the<br><em>Digital Age</em></h2>
+        <div class="sline" style="margin-bottom:28px"></div>
+        <div class="prose">
+          <p><a href="https://infinitytechconsulting.com/" class="ilink">Infinity Technology Consulting</a> is becoming an important part of the modern business world where companies rely heavily on digital solutions, advanced software, and smart technology strategies to stay competitive. In today's rapidly changing environment, businesses need expert guidance to manage technology, improve operations, strengthen cybersecurity, and increase productivity. This is where technology consulting services play a major role.</p>
+          <p>Companies of all sizes are facing digital transformation challenges. From cloud computing and data management to software development and cybersecurity, organizations need professional support to make the right decisions. Infinity Technology Consulting helps businesses understand modern technology trends and implement solutions that support long-term growth.</p>
+          <p>Technology consulting is no longer limited to large corporations. Small businesses, startups, educational institutions, healthcare organizations, and online companies also depend on expert consultants to improve efficiency and solve technical problems. A professional technology consulting service can help businesses reduce costs, improve workflow, and increase overall performance.</p>
+          <p>As digital innovation continues to grow, technology consulting firms are becoming essential partners for businesses that want to remain successful in competitive markets.</p>
+        </div>
+      </div>
+      <div class="side-stack">
+        <div class="sc dark">
+          <div class="sc-lbl lt">Core Mission</div>
+          <div class="sc-val lt" style="font-size:15px">Smart Technology<br>for Business Growth</div>
+          <div class="sc-note lt">Expert guidance at every stage of digital evolution</div>
+        </div>
+        <div class="sc">
+          <div class="sc-lbl">Serves</div>
+          <div class="sc-val" style="font-size:14px;color:var(--teal)">All Business<br>Sizes</div>
+          <div class="sc-note">Startups to large enterprises</div>
+        </div>
+        <div class="sc">
+          <div class="sc-lbl">Focus Areas</div>
+          <div class="sc-val" style="font-size:13px;color:var(--blue)">Cloud · Security<br>Software · Strategy</div>
+          <div class="sc-note">End-to-end digital solutions</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHAT IS -->
+<section class="whatis fade">
+  <div class="wrap">
+    <div class="whatis-g">
+      <div class="whatis-body">
+        <div class="eye">Overview</div>
+        <h2 class="sh">What Is Infinity<br><em>Technology Consulting?</em></h2>
+        <div class="sline" style="margin-bottom:24px"></div>
+        <div class="prose">
+          <p>Infinity Technology Consulting refers to professional technology advisory and IT support services designed to help businesses improve their digital systems and operations. These consulting services focus on analyzing business needs, identifying technical challenges, and implementing effective technology solutions.</p>
+          <p>Technology consultants work with organizations to improve infrastructure, software systems, cybersecurity, cloud services, and overall digital performance. Their goal is to help businesses use technology more effectively while reducing operational risks.</p>
+          <p>Consulting firms often provide strategic planning, technical support, software integration, and digital transformation guidance. This allows businesses to focus on growth while experts manage technical solutions.</p>
+        </div>
+        <div class="pquote" style="margin-top:22px"><p>Consulting allows businesses to focus on growth while experts handle the technical complexity.</p></div>
+      </div>
+      <div class="focus-list">
+        <div class="fl"><span class="fl-ico">🔍</span><p class="fl-text"><strong>Business Analysis</strong> — Analyzing existing systems to identify inefficiencies and technical weaknesses holding growth back.</p></div>
+        <div class="fl"><span class="fl-ico">🏗️</span><p class="fl-text"><strong>Infrastructure Improvement</strong> — Upgrading and optimizing IT infrastructure for better performance and reliability.</p></div>
+        <div class="fl"><span class="fl-ico">🛡️</span><p class="fl-text"><strong>Cybersecurity Management</strong> — Implementing strong security measures to protect business data and operations.</p></div>
+        <div class="fl"><span class="fl-ico">☁️</span><p class="fl-text"><strong>Cloud Services</strong> — Migrating and managing cloud platforms that improve flexibility and collaboration.</p></div>
+        <div class="fl"><span class="fl-ico">📋</span><p class="fl-text"><strong>Strategic Planning</strong> — Creating long-term technology roadmaps aligned with business goals and growth objectives.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- IMPORTANCE -->
+<section class="importance fade">
+  <div class="wrap">
+    <div class="eye">Why It Matters</div>
+    <h2 class="sh" style="margin-bottom:14px">Importance of Technology Consulting<br>in <em style="color:var(--teal)">Modern Business</em></h2>
+    <div class="imp-g">
+      <div class="imp-body">
+        <p>Technology plays a central role in almost every industry today. Businesses depend on software, online systems, cloud platforms, and digital communication tools to manage daily operations. Without proper technical guidance, organizations may struggle with security risks, outdated systems, and inefficient workflows.</p>
+        <p>Technology consulting helps companies adapt to changing digital environments and implement modern solutions that improve productivity. Consultants also help businesses identify weaknesses in their systems and recommend better alternatives.</p>
+        <p>Another important benefit is cost efficiency. Many companies waste resources on unnecessary software or outdated infrastructure. Technology consultants analyze these issues and create smarter solutions that save money and improve performance. Businesses that invest in technology consulting are often better prepared for future challenges and market competition.</p>
+      </div>
+      <div class="imp-cards">
+        <div class="ic"><span class="ic-ico">📉</span><div class="ic-t">Cost Efficiency</div><p class="ic-d">Eliminate waste from outdated systems and unnecessary software subscriptions.</p></div>
+        <div class="ic"><span class="ic-ico">⚡</span><div class="ic-t">Productivity Boost</div><p class="ic-d">Streamlined workflows and better tools help teams work faster and smarter.</p></div>
+        <div class="ic"><span class="ic-ico">🔐</span><div class="ic-t">Security Strength</div><p class="ic-d">Expert security strategies protect against evolving cyber threats.</p></div>
+        <div class="ic"><span class="ic-ico">🚀</span><div class="ic-t">Growth Ready</div><p class="ic-d">Future-proof infrastructure keeps businesses competitive in changing markets.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES TABLE -->
+<section class="services fade">
+  <div class="wrap">
+    <div class="eye">What We Offer</div>
+    <h2 class="sh">Services Offered by Infinity<br><em>Technology Consulting</em></h2>
+    <div class="sline"></div>
+    <div class="tbl-outer">
+      <table>
+        <thead>
+          <tr><th>Service</th><th>Purpose</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>IT Infrastructure Support</td><td><span class="svc-pill sp-c">Improves system performance</span></td></tr>
+          <tr><td>Cybersecurity Solutions</td><td><span class="svc-pill sp-b">Protects business data</span></td></tr>
+          <tr><td>Cloud Computing Services</td><td><span class="svc-pill sp-a">Enhances flexibility and storage</span></td></tr>
+          <tr><td>Software Development</td><td><span class="svc-pill sp-d">Builds customized applications</span></td></tr>
+          <tr><td>Digital Transformation</td><td><span class="svc-pill sp-e">Modernizes business operations</span></td></tr>
+          <tr><td>Technical Support</td><td><span class="svc-pill sp-f">Resolves IT-related issues</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="font-size:12px;color:var(--muted);margin-top:12px">These services help businesses operate more efficiently and remain competitive in digital markets.</p>
+  </div>
+</section>
+
+<!-- ROLE -->
+<section class="role fade">
+  <div class="wrap">
+    <div class="role-g">
+      <div class="role-body">
+        <div class="eye">Consultant Function</div>
+        <h2 class="sh">Role of Technology<br><em>Consultants</em></h2>
+        <div class="sline" style="margin-bottom:24px"></div>
+        <div class="prose">
+          <p>Technology consultants act as advisors who help organizations make better technical decisions. They study existing systems, identify weaknesses, and recommend strategies that improve business performance.</p>
+          <p>Consultants often work closely with management teams to understand company goals and technical challenges. Based on this analysis, they create solutions tailored to business needs. Technology consultants also assist with implementation, testing, and ongoing support. Their expertise helps organizations avoid common technical problems and improve long-term efficiency.</p>
+          <p>The role of consultants is especially important during digital transformation projects where businesses adopt new technologies and workflows.</p>
+        </div>
+      </div>
+      <div class="role-steps">
+        <div class="rs"><div class="rs-num">1</div><div><div class="rs-t">System Analysis</div><p class="rs-d">Thoroughly studying existing infrastructure to identify strengths, gaps, and opportunities for improvement.</p></div></div>
+        <div class="rs"><div class="rs-num">2</div><div><div class="rs-t">Strategy Development</div><p class="rs-d">Creating customized technology roadmaps aligned with specific business goals and growth targets.</p></div></div>
+        <div class="rs"><div class="rs-num">3</div><div><div class="rs-t">Implementation Support</div><p class="rs-d">Hands-on assistance during deployment, ensuring smooth adoption of new systems and technologies.</p></div></div>
+        <div class="rs"><div class="rs-num">4</div><div><div class="rs-t">Testing & Validation</div><p class="rs-d">Rigorous testing to verify solutions perform as expected before full business rollout.</p></div></div>
+        <div class="rs"><div class="rs-num">5</div><div><div class="rs-t">Ongoing Support</div><p class="rs-d">Continuous monitoring and support to maintain performance and address emerging technical challenges.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BENEFITS -->
+<section class="benefits fade">
+  <div class="wrap">
+    <div class="benefits-g">
+      <div class="benefits-body">
+        <div class="eye">Key Advantages</div>
+        <h2 class="sh">Benefits of Hiring a<br><em>Technology Consulting Firm</em></h2>
+        <div class="sline" style="margin-bottom:24px"></div>
+        <div class="prose">
+          <p>Businesses gain several advantages when working with professional technology consultants. One major benefit is access to expert knowledge. Consultants stay updated with the latest industry trends and technologies, allowing businesses to benefit from modern solutions.</p>
+          <p>Another important advantage is improved cybersecurity. Cyber threats continue to increase worldwide, and businesses need stronger security systems to protect sensitive information. Technology consultants help organizations strengthen data protection and reduce risks.</p>
+          <p>Consulting services also improve productivity by streamlining workflows and automating repetitive tasks. Better systems allow employees to work more efficiently and focus on important responsibilities. Companies also benefit from reduced downtime because consultants help maintain reliable IT infrastructure and technical support systems.</p>
+        </div>
+      </div>
+      <div class="ben-grid">
+        <div class="bg"><span class="bg-ico">🧠</span><div class="bg-t">Expert Knowledge</div><p class="bg-d">Access to the latest technology trends and industry best practices.</p></div>
+        <div class="bg"><span class="bg-ico">🔒</span><div class="bg-t">Better Security</div><p class="bg-d">Stronger protection for sensitive business and customer data.</p></div>
+        <div class="bg"><span class="bg-ico">📈</span><div class="bg-t">Higher Productivity</div><p class="bg-d">Streamlined workflows and automation free teams for what matters.</p></div>
+        <div class="bg"><span class="bg-ico">⏱️</span><div class="bg-t">Reduced Downtime</div><p class="bg-d">Reliable infrastructure maintained by expert technical support teams.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DIGITAL TRANSFORMATION -->
+<section class="dt fade">
+  <div class="wrap">
+    <div class="eye">Strategic Priority</div>
+    <h2 class="sh" style="margin-bottom:14px">Why Digital Transformation<br><em style="color:var(--teal)">Matters</em></h2>
+    <div class="dt-g">
+      <div class="dt-body">
+        <p>Digital transformation is one of the biggest priorities for modern businesses. Companies that fail to adopt modern technology often struggle to compete with more innovative organizations. Technology consulting firms help businesses transition from outdated systems to modern digital solutions.</p>
+        <p>This process may involve cloud migration, software upgrades, automation, and improved communication systems. Digital transformation improves customer experiences, increases operational efficiency, and creates better opportunities for growth. Businesses can also respond faster to market changes and customer demands.</p>
+        <p>Organizations that embrace digital transformation are often more flexible and prepared for future technological developments.</p>
+      </div>
+      <div class="dt-items">
+        <div class="dti"><span class="dti-ico">☁️</span><div><div class="dti-t">Cloud Migration</div><p class="dti-d">Moving from legacy systems to flexible, scalable cloud infrastructure.</p></div></div>
+        <div class="dti"><span class="dti-ico">🤖</span><div><div class="dti-t">Process Automation</div><p class="dti-d">Replacing repetitive manual tasks with efficient automated workflows.</p></div></div>
+        <div class="dti"><span class="dti-ico">💻</span><div><div class="dti-t">Software Upgrades</div><p class="dti-d">Replacing outdated software with modern, integrated platforms.</p></div></div>
+        <div class="dti"><span class="dti-ico">📡</span><div><div class="dti-t">Communication Systems</div><p class="dti-d">Improved digital communication tools for better team collaboration.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CYBERSECURITY -->
+<section class="cyber fade">
+  <div class="wrap">
+    <div class="cyber-g">
+      <div class="cyber-body">
+        <div class="eye">Protection First</div>
+        <h2 class="sh">Cybersecurity and<br><em>Business Protection</em></h2>
+        <div class="sline" style="margin-bottom:24px"></div>
+        <div class="prose">
+          <p>Cybersecurity has become one of the most important concerns for businesses today. Companies store valuable customer data, financial records, and confidential information online, making them targets for cyberattacks. Technology consulting firms help businesses create strong security systems to protect against threats.</p>
+          <p>Security strategies may include firewall protection, encryption, secure cloud systems, employee training, and regular security audits. These measures reduce vulnerabilities and improve business safety.</p>
+          <p>Strong cybersecurity also builds trust with customers and business partners because people want assurance that their information is protected.</p>
+        </div>
+      </div>
+      <div class="threat-cards">
+        <div class="tc"><span class="tc-ico">🦠</span><div><div class="tc-t">Malware Protection</div><p class="tc-d">Advanced endpoint security to detect and block malicious software before damage occurs.</p></div></div>
+        <div class="tc"><span class="tc-ico">🎣</span><div><div class="tc-t">Anti-Phishing</div><p class="tc-d">Employee training and email security filters to prevent social engineering attacks.</p></div></div>
+        <div class="tc"><span class="tc-ico">🔥</span><div><div class="tc-t">Firewall & Encryption</div><p class="tc-d">Enterprise-grade firewall protection and data encryption across all systems.</p></div></div>
+        <div class="tc"><span class="tc-ico">🔍</span><div><div class="tc-t">Security Audits</div><p class="tc-d">Regular vulnerability assessments to identify and fix weaknesses before attackers do.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CLOUD -->
+<section class="cloud fade">
+  <div class="wrap">
+    <div class="cloud-g">
+      <div class="cloud-body">
+        <div class="eye">Infrastructure</div>
+        <h2 class="sh">Cloud Computing and<br><em>Modern Technology Solutions</em></h2>
+        <div class="sline" style="margin-bottom:24px"></div>
+        <div class="prose">
+          <p>Cloud computing has transformed the way businesses store and manage data. Instead of relying only on physical servers, organizations can now access cloud platforms for storage, collaboration, and software management.</p>
+          <p>Technology consultants help businesses move to cloud-based systems that improve flexibility and accessibility. Cloud solutions allow employees to work remotely, share files easily, and access information from different devices.</p>
+          <p>Cloud computing also reduces hardware costs and improves data backup systems. This makes it a popular solution for businesses seeking modern and scalable technology infrastructure.</p>
+        </div>
+      </div>
+      <div class="cloud-features">
+        <div class="cf"><span class="cf-ico">📦</span><div class="cf-t">Scalable Storage</div><p class="cf-d">Expand or reduce storage capacity instantly as business needs change.</p></div>
+        <div class="cf"><span class="cf-ico">🤝</span><div class="cf-t">Remote Collaboration</div><p class="cf-d">Teams access files and tools from anywhere, on any device.</p></div>
+        <div class="cf"><span class="cf-ico">💾</span><div class="cf-t">Automated Backup</div><p class="cf-d">Data backup systems that run automatically without manual intervention.</p></div>
+        <div class="cf"><span class="cf-ico">💰</span><div class="cf-t">Cost Reduction</div><p class="cf-d">Eliminate expensive physical hardware and maintenance overhead costs.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- INDUSTRIES -->
+<section class="industries fade">
+  <div class="wrap">
+    <div class="eye">Who We Serve</div>
+    <h2 class="sh">Common Industries Using<br><em>Technology Consulting</em></h2>
+    <div class="sline"></div>
+    <div class="ind-grid">
+      <div class="ind"><span class="ind-ico">🏥</span><div class="ind-name">Healthcare</div></div>
+      <div class="ind"><span class="ind-ico">🎓</span><div class="ind-name">Education</div></div>
+      <div class="ind"><span class="ind-ico">🏦</span><div class="ind-name">Financial Services</div></div>
+      <div class="ind"><span class="ind-ico">🛒</span><div class="ind-name">E-Commerce</div></div>
+      <div class="ind"><span class="ind-ico">🏭</span><div class="ind-name">Manufacturing</div></div>
+      <div class="ind"><span class="ind-ico">🏠</span><div class="ind-name">Real Estate</div></div>
+      <div class="ind"><span class="ind-ico">🛍️</span><div class="ind-name">Retail</div></div>
+      <div class="ind"><span class="ind-ico">📣</span><div class="ind-name">Marketing Agencies</div></div>
+    </div>
+    <p style="font-size:13px;color:var(--muted);margin-top:20px">These industries rely on technology to improve communication, security, customer service, and operational efficiency.</p>
+  </div>
+</section>
+
+<!-- FUTURE -->
+<section class="future fade">
+  <div class="wrap">
+    <div class="eye">What's Next</div>
+    <h2 class="sh" style="margin-bottom:14px">Future of Technology<br><em style="color:var(--teal)">Consulting</em></h2>
+    <div class="future-g">
+      <div class="future-body">
+        <p>The demand for technology consulting is expected to grow as businesses continue adopting digital systems and automation technologies. Artificial intelligence, cloud computing, cybersecurity, and data analytics are becoming major focus areas for modern organizations.</p>
+        <p>Technology consultants will continue helping businesses adapt to changing trends and implement smarter solutions. Companies that invest in professional consulting services are likely to remain more competitive in the future.</p>
+        <p>Remote work, digital collaboration, and online business operations are also increasing the need for advanced technology infrastructure and support services.</p>
+      </div>
+      <div class="future-cards">
+        <div class="fc-card"><span class="fcc-ico">🤖</span><div class="fcc-t">Artificial Intelligence</div><p class="fcc-d">AI integration becoming central to business automation and decision-making.</p></div>
+        <div class="fc-card"><span class="fcc-ico">📊</span><div class="fcc-t">Data Analytics</div><p class="fcc-d">Advanced data insights driving smarter business strategies and outcomes.</p></div>
+        <div class="fc-card"><span class="fcc-ico">🌐</span><div class="fcc-t">Remote Infrastructure</div><p class="fcc-d">Growing demand for distributed team support and digital collaboration tools.</p></div>
+        <div class="fc-card"><span class="fcc-ico">🔮</span><div class="fcc-t">Smarter Automation</div><p class="fcc-d">Next-generation automation reducing manual work across all business functions.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TIPS -->
+<section class="tips fade">
+  <div class="wrap">
+    <div class="tips-g">
+      <div class="tips-body">
+        <div class="eye">Selection Guide</div>
+        <h2 class="sh">Tips for Choosing a<br><em>Technology Consulting Firm</em></h2>
+        <div class="sline" style="margin-bottom:24px"></div>
+        <div class="prose">
+          <p>Businesses should carefully evaluate consulting firms before making decisions. Experience, technical expertise, and communication skills are important factors when selecting a consulting partner.</p>
+          <p>Organizations should look for consultants who understand industry-specific challenges and provide customized solutions instead of generic recommendations. Checking client reviews, service quality, and technical certifications can also help businesses find reliable consulting providers.</p>
+          <p>A strong consulting partnership can improve business growth, security, and operational success over the long term.</p>
+        </div>
+      </div>
+      <div class="tips-list">
+        <div class="tip"><p class="tip-text"><strong>Evaluate Experience</strong> — Look for consultants with proven track records in your specific industry and business size.</p></div>
+        <div class="tip"><p class="tip-text"><strong>Check Technical Expertise</strong> — Verify certifications, technical qualifications, and knowledge of current technology standards.</p></div>
+        <div class="tip"><p class="tip-text"><strong>Assess Communication Skills</strong> — Strong communicators explain complex tech clearly to non-technical business owners.</p></div>
+        <div class="tip"><p class="tip-text"><strong>Request Custom Solutions</strong> — Avoid firms that offer only generic packages — your business needs tailored strategies.</p></div>
+        <div class="tip"><p class="tip-text"><strong>Review Client Feedback</strong> — Check testimonials, case studies, and reviews from businesses similar to yours.</p></div>
+        <div class="tip"><p class="tip-text"><strong>Verify Certifications</strong> — Confirm technical certifications relevant to the services you need are current and valid.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONCLUSION -->
+<section class="conc fade">
+  <div class="wrap">
+    <div class="conc-line"></div>
+    <h2>Technology Consulting:<br>Essential for <em>Digital Success</em></h2>
+    <p>Infinity Technology Consulting represents the growing importance of professional technology solutions in today's digital business environment. Modern organizations depend on technology for communication, security, operations, and customer engagement, making expert consulting services more valuable than ever.</p>
+    <p>From cybersecurity and cloud computing to digital transformation and software support, technology consulting helps businesses improve efficiency and stay competitive. Companies that invest in modern technology strategies are often better prepared for future challenges and opportunities.</p>
+    <p>As technology continues to evolve rapidly, consulting services will remain essential for organizations seeking innovation, growth, and long-term success in the digital age.</p>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="ftr">
+    <div class="ftr-g">
+      <div>
+        <a href="https://infinitytechconsulting.com/" class="ftr-logo-wrap">
+          <div class="logo-mark">∞</div>
+          <div>
+            <span class="logo-name">Infinity Tech Consulting</span>
+            <span class="logo-sub">Modern Business Growth</span>
+          </div>
+        </a>
+        <p class="ftr-desc">Professional technology consulting delivering cybersecurity, cloud, digital transformation, and IT support for businesses of all sizes.</p>
+      </div>
+      <div class="ftr-col">
+        <h4>Services</h4>
+        <a href="#">IT Infrastructure</a>
+        <a href="#">Cybersecurity</a>
+        <a href="#">Cloud Computing</a>
+        <a href="#">Software Development</a>
+        <a href="#">Technical Support</a>
+      </div>
+      <div class="ftr-col">
+        <h4>Solutions</h4>
+        <a href="#">Digital Transformation</a>
+        <a href="#">Data Management</a>
+        <a href="#">Remote Work Setup</a>
+        <a href="#">System Integration</a>
+      </div>
+      <div class="ftr-col">
+        <h4>Company</h4>
+        <a href="https://infinitytechconsulting.com/">About Us</a>
+        <a href="#">Industries</a>
+        <a href="#">Case Studies</a>
+        <a href="#">Contact</a>
+      </div>
+    </div>
+    <div class="ftr-btm">
+      <p>© 2026 InfinityTechConsulting.com — All rights reserved.</p>
+      <div class="ftags">
+        <span class="ftag">IT Advisory</span>
+        <span class="ftag">Cybersecurity</span>
+        <span class="ftag">Cloud Solutions</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+const io=new IntersectionObserver(e=>{
+  e.forEach(el=>{if(el.isIntersecting)el.target.classList.add('on')});
+},{threshold:0.07});
+document.querySelectorAll('.fade').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
